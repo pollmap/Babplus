@@ -1,1 +1,1 @@
-print("hello world")
+print("밥플러스 가자")
